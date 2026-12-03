@@ -1,0 +1,8 @@
+fecha,producto,categoria,cantidad,precio_unitario,stock_restante
+2026-11-01,Arroz Grano Largo 1kg,Abarrotes,15,1290,45
+2026-11-01,Leche Descremada 1L,Lacteos,24,1050,18
+2026-11-02,Atun al Agua 170g,Conservas,30,1490,12
+2026-11-02,Porotos Negros 1kg,Abarrotes,10,1650,8
+2026-11-03,Arroz Grano Largo 1kg,Abarrotes,8,1290,37
+2026-11-03,Leche Descremada 1L,Lacteos,-2,1050,20
+2026-11-04,Atun al Agua 170g,Conservas,20,0
